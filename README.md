@@ -20,7 +20,6 @@ komuter-nlp-analytics/
 ├── model_evaluation.py       # Skrip evaluasi metrik klasifikasi (Precision, Recall, F1)
 ├── fetch_data.py             # Skrip opsional scraping ulasan publik Google Play Store
 ├── requirements.txt          # Daftar pustaka Python
-├── LINKEDIN_POST.md          # Draf publikasi portofolio di LinkedIn
 └── README.md                 # Dokumentasi proyek
 ```
 
