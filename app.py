@@ -42,7 +42,7 @@ def clean_text(text: str) -> str:
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("data/ulasan_krl.csv")
+    df = pd.read_csv("ulasan_krl.csv")
     df["clean_ulasan"] = df["ulasan"].apply(clean_text)
     return df
 
